@@ -1,4 +1,4 @@
-Responsável por exibir a opção mais custo beneficio.
+Este requisito é realizado quando acontece o calculo da proporção é feito para exibir o valor a proporção.
 
 Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/pedro137/teste/wiki/RF01).
 
@@ -7,8 +7,7 @@ Para maiores informações sobre o requisito, consulte o [RF01](https://github.c
 
 ## Pré-condição
 
-Deve ser digitado uma opção de tipo carro não flex.
-
+Deve ser digitado K/M por litro .
 ## Pós-condição
 
 O sistema irá retornar ao menu.
