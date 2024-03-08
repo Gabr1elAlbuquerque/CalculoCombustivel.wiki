@@ -1,6 +1,6 @@
 Este requisito é realizado quando o usuário termina o processo de uma das opções principais do menu.
 
-Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/pedro137/teste/wiki/RF01).
+Para maiores informações sobre o requisito, consulte o [Casos de uso](https://github.com/Gabr1elAlbuquerque/CalculoCombustivel/wiki/Casos-de-Uso).
 
 ## Autores
 
