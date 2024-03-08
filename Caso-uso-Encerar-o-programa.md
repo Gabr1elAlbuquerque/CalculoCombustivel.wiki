@@ -1,6 +1,6 @@
 Este requisito é realizado quando o usuário confirma a saída do programa.
 
-Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/pedro137/teste/wiki/RF01).
+Para maiores informações sobre o requisito, consulte o [Casos de uso](https://github.com/Gabr1elAlbuquerque/CalculoCombustivel/wiki/Casos-de-Uso).
 
 ## Autores
 
